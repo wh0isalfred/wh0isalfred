@@ -1,16 +1,17 @@
-## Hi there 👋
+# Alfred Enyinna
 
-<!--
-**wh0isalfred/wh0isalfred** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity | Software Engineering**
 
-Here are some ideas to get you started:
+I'm a cybersecurity practitioner with a strong foundation in software engineering. I work across security, systems and software development, with a focus on understanding how technology works, identifying weaknesses and building secure, reliable solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of focus
+- Security operations and incident investigation
+- Network and system security
+- Digital forensics
+- Cloud security
+- Secure software development
+
+### Technologies
+Python · Linux · Windows · SQL · JavaScript · TypeScript · React · Git · Supabase
+
+[LinkedIn](https://linkedin.com/in/wh0isalfred) · [GitHub](https://github.com/wh0isalfred)
