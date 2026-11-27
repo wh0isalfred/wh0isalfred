@@ -11,7 +11,17 @@ I'm a cybersecurity practitioner with a strong foundation in software engineerin
 - Cloud security
 - Secure software development
 
-### Technologies
-Python · Linux · Windows · SQL · JavaScript · TypeScript · React · Git · Supabase
+### Technologies & Tools
+
+**Languages & Development**
+- Python, JavaScript, TypeScript, SQL
+- React, Next.js, Node.js
+- Git, GitHub, Supabase
+
+**Systems & Security**
+- Linux
+- Windows, PowerShell
+- Wireshark
+
 
 [LinkedIn](https://linkedin.com/in/wh0isalfred) · [GitHub](https://github.com/wh0isalfred)
